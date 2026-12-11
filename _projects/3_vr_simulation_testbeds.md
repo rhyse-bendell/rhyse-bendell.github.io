@@ -149,3 +149,8 @@ Mars Colony is the first task package because it cleanly combines:
 But the architecture is not Mars-specific. Because the task model is encoded as configurable packages containing sources, DIK elements, derivations, rules, goals, plan methods, interaction targets, communication catalogs, and construction templates, the same simulation framework can be extended to other teaming tasks that depend on macrocognition: any domain where people must inspect distributed information, integrate partial knowledge, externalize plans, coordinate under constraints, and adapt when progress stalls.
 
 That broader goal is one of the project’s main contributions. Mars Colony is both a concrete experimental environment and a proving ground for a more general macrocognition simulation framework.
+
+## Related Publications
+
+- Bendell, Fiore, & Williams (in press). Modeling Collaborative Problem Solving: Bridging Theory, Measurement, and Simulation with the Macrocognition in Teams Framework. *Chapter in the forthcoming Oxford Handbook of Team Performance Measurement (M. Rosen & E. Salas, Eds.); conceptual foundation rather than a completed evaluation of this simulator.*
+- Fiore, Bendell, & Williams (2023). [Virtual Teams and Team Cognition](https://www.elgaronline.com/view/edcoll/9781802200508/9781802200508.00025.xml).
