@@ -326,3 +326,8 @@ featured: true
     </p>
   </section>
 </div>
+
+## Related Publications
+
+- Maimon et al. (2017). [Transdermal optogenetic peripheral nerve stimulation](https://doi.org/10.1088/1741-2552/aa5e20).
+- Maimon et al. (2016). [Assessment of nerve regeneration through a novel microchannel array](https://doi.org/10.4172/2329-9096.1000332).
