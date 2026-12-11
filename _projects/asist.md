@@ -139,10 +139,23 @@ Researchers interested in human-AI teaming, team cognition, multimodal team data
 - **Flocking Component** — [ASIST flocking component](https://artificialsocialintelligence.org/agents/flocking/)
 - **Data Portal** — [ASIST data portal](https://artificialsocialintelligence.org/data/)
 
-### Publications
+## Related Publications
 
-- **Nature Scientific Reports paper** — [Scientific Reports article](https://www.nature.com/articles/s41598-024-63122-8)
-- **Sparse-data profiling paper** — [SAGE abstract](https://journals.sagepub.com/doi/abs/10.1177/1071181321651354b)
-- **Conceptual framework paper** — [SAGE abstract](https://journals.sagepub.com/doi/abs/10.1177/1071181321651343)
-- **Springer chapter** — [Springer chapter](https://link.springer.com/chapter/10.1007/978-3-030-80285-1_3)
-- **Autonomous advisors perceptions paper** — [SAGE abstract](https://journals.sagepub.com/doi/abs/10.1177/21695067231192207)
+- Bendell et al. (2025). [Artificial social intelligence in teamwork: how team traits influence human-AI dynamics in complex tasks](https://doi.org/10.3389/frobt.2025.1487883).
+- Bendell et al. (2024). [Individual and team profiling to support theory of mind in artificial social intelligence](https://doi.org/10.1038/s41598-024-63122-8).
+- Williams et al. (2023). [Artificial Social Intelligence in Action: Lessons Learned from Human-Agent Hybrid Search and Rescue](https://doi.org/10.54941/ahfe1004190).
+- Bendell et al. (2023). [Interventions by Artificial Socially Intelligent Agents in Collaborative Environments: Impacts on Team Performance and Knowledge Externalization](https://doi.org/10.54941/ahfe1004189).
+- Bendell et al. (2023). [Teamwork Traits Associated with Positive Perceptions of the Dependability and Utility of Autonomous Advisors](https://doi.org/10.1177/21695067231192207).
+- Williams et al. (2023). [Factor Analysis of a Generalized Video Game Experience Measure](https://doi.org/10.1177/21695067231192224).
+- Williams et al. (2023). [The Role of Artificial Theory of Mind in Supporting Human-Agent Teaming Interactions](https://openaccess.cms-conferences.org/publications/book/978-1-958651-59-9/article/978-1-958651-59-9_4).
+- Bendell et al. (2023). [Participant Gaming Experience Predicts Mental Model Formation, Task Performance, and Teaming Behavior in Simulated Search and Rescue](https://doi.org/10.54941/ahfe1003569).
+- Bendell et al. (2021). [Supporting Social Interactions in Human-AI Teams: Profiling Human Teammates from Sparse Data](https://doi.org/10.1177/1071181321651354b).
+- Bendell et al. (2021). [Towards Artificial Social Intelligence: Inherent Features, Individual Differences, Mental Models, and Theory of Mind](https://link.springer.com/chapter/10.1007/978-3-030-80285-1_3).
+- Williams et al. (2021). [Towards a Conceptual Framework of Comprehensive Video Game Player Profiles](https://doi.org/10.1177/1071181321651343).
+- Bendell et al. (2020). [Knowledge and Experience in Video Game Play: Understanding Individual Differences and Mental Model Transfer Across Game Genres](https://doi.org/10.1177/1071181320641379).
+
+### Other research outputs
+
+- Bendell (2026). [Quantifying Spatial Coordination: Boid-Inspired Flocking Metrics for Team Process and Performance](https://hfesam2026.conference-program.com/presentation/?id=LECT612&sess=sess170). *HFES conference lecture.*
+- Bendell, Williams, Fiore, & Jentsch (2023). [University of Central Florida ASIST Study 3 Results Registration](https://osf.io/ndk56/). *OSF research registration.*
+- Bendell, Williams, Fiore, & Jentsch (2022). [University of Central Florida ASIST Study 3 Hypotheses Preregistration](https://osf.io/s7r6k/). *OSF preregistration.*
