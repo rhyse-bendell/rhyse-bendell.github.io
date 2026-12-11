@@ -110,3 +110,8 @@ For future space-mission contexts, that distinction matters because teams may ne
 Taken together, these lines of work advance a broader agenda for understanding how teams think and work together in high-consequence environments. The Mars Colony project provides a rich experimental setting for studying macrocognition as it unfolds through communication, movement, artifacts, and coordinated action. The process-loss study helps explain when collaboration enhances performance and when it instead introduces friction. The simulator extends both efforts into a computational platform for theory testing and future AI-support research.
 
 This is why I see the project as more than a collection of studies. It is a connected program of work on how teams build knowledge, coordinate under uncertainty, and can eventually be supported by intelligent systems that recognize the difference between healthy collaboration and struggling teams.
+
+## Related Publications and Presentations
+
+- Bendell, Williams, & Fiore (2025). [When Not to Team: Evaluating Process Loss in the Context of Problem Structures and Constraints](https://hfesam2025.conference-program.com/presentation/?id=LECT531&sess=sess293). *HFES conference lecture.*
+- Williams, Bendell, Steiger, & Fiore (2025). [Developing Artificial Social Intelligence to Augment Collaborative Problem Solving for Future Space Missions](https://ahfe.org/files/AHFE2025_FinalProgram.pdf). *AHFE conference contribution (program).*
