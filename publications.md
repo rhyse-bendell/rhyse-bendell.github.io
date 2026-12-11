@@ -273,6 +273,13 @@ permalink: /publications/
     <h2 id="full-publications-heading">Full Publication List</h2>
 
     <div class="year-group">
+      <h3>2026</h3>
+      <ol class="full-list">
+        <li><a href="https://doi.org/10.1177/10711813261475194" target="_blank" rel="noopener noreferrer">Fiore, S. M., Bendell, R., Chamberlain, B., Fernberg, P., Evans, D., Poynor, A., &amp; Cook, F. (2026). Digital Exhaust as Team Data: A Socio-Technical Measurement Framework for Monitoring and Supporting Digitally Mediated Scientific Teams. <em>Proceedings of the Human Factors and Ergonomics Society Annual Meeting</em>.</a></li>
+      </ol>
+    </div>
+
+    <div class="year-group">
       <h3>2025</h3>
       <ol class="full-list">
         <li>Bendell, R., Fiore, S. M., &amp; Williams, J. (in press). Modeling Collaborative Problem Solving - Bridging Theory, Measurement, and Simulation with the Macrocognition in Teams Framework. In M. Rosen &amp; E. Salas (Eds.), Oxford Handbook of Team Performance Measurement, Oxford University Press.<div class="entry-note">Publisher page not yet located.</div></li>
@@ -300,7 +307,7 @@ permalink: /publications/
         <li><a href="https://journals.sagepub.com/doi/10.1177/21695067231192207" target="_blank" rel="noopener noreferrer">Bendell, R., Williams, J., Fiore, S. M., &amp; Jentsch, F. (2023). Teamwork Traits Associated with Positive Perceptions of the Dependability and Utility of Autonomous Advisors. Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 67(1), 440–445.</a></li>
         <li><a href="https://journals.sagepub.com/doi/10.1177/21695067231192224" target="_blank" rel="noopener noreferrer">Williams, J., Bendell, R., Fiore, S. M., &amp; Jentsch, F. (2023). Factor Analysis of a Generalized Video Game Experience Measure. Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 67(1), 1741–1747.</a></li>
         <li><a href="https://openaccess.cms-conferences.org/publications/book/978-1-958651-59-9/article/978-1-958651-59-9_4" target="_blank" rel="noopener noreferrer">Williams, J., Bendell, R., Fiore, S., &amp; Jentsch, F. (2023). The Role of Artificial Theory of Mind in Supporting Human-Agent Teaming Interactions. In Human Factors and Simulation (AHFE Open Access).</a></li>
-        <li>Bendell, R., Williams, J., Fiore, S., &amp; Jentsch, F. (2023). Participant Gaming Experience Predicts Mental Model Formation, Task Performance, and Teaming Behavior in Simulated Search and Rescue.<div class="entry-note">Stable publication page not yet confirmed.</div></li>
+        <li><a href="https://doi.org/10.54941/ahfe1003569" target="_blank" rel="noopener noreferrer">Bendell, R., Williams, J., Fiore, S., &amp; Jentsch, F. (2023). Participant Gaming Experience Predicts Mental Model Formation, Task Performance, and Teaming Behavior in Simulated Search and Rescue. In <em>Human Factors and Simulation</em> (AHFE Open Access).</a></li>
         <li><a href="https://www.elgaronline.com/view/edcoll/9781802200508/9781802200508.00025.xml" target="_blank" rel="noopener noreferrer">Fiore, S. M., Bendell, R., &amp; Williams, J. (2023). Virtual Teams and Team Cognition. In L. Gilson, T. Maynard, &amp; T. O’Neill (Eds.), Handbook of Virtual Work (pp. 280–304). Edward Elgar Publishing.</a></li>
         <li><a href="https://osf.io/ndk56/" target="_blank" rel="noopener noreferrer">Bendell, R., Williams, J., Fiore, S. M., &amp; Jentsch, F. (2023). University of Central Florida ASIST Study 3 Results Registration. OSF.</a></li>
       </ol>
