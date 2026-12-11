@@ -65,6 +65,38 @@ featured: true
       color: #333;
     }
 
+    /* Keep both neural-interface photos and their warnings on a common grid. */
+    .mit-engineering-page .mit-microchannel-grid .mit-media-card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .mit-engineering-page .mit-microchannel-grid .censored-image__media {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      flex-shrink: 0;
+      background: #101820;
+    }
+
+    .mit-engineering-page .mit-microchannel-grid .censored-image__img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      object-fit: contain;
+      background: #101820;
+    }
+
+    .mit-engineering-page .mit-microchannel-grid .mit-media-card figcaption {
+      flex: 1;
+    }
+
+    .mit-engineering-page .mit-microchannel-grid .censored-image__toggle {
+      color: #ffffff;
+      background: rgba(5, 8, 14, 0.64);
+    }
+
     .mit-engineering-page .mit-callout {
       border: 1px solid #e3e3e3;
       border-left: 4px solid #8d8d8d;
@@ -78,30 +110,6 @@ featured: true
     .mit-engineering-page .mit-callout.warning {
       border-left-color: #9a5d00;
       background: #fff8ee;
-    }
-
-    .mit-engineering-page .mit-video-grid {
-      display: grid;
-      gap: 1rem;
-      margin-top: 1rem;
-    }
-
-    .mit-engineering-page .mit-video-card {
-      border: 1px solid #e6e6e6;
-      border-radius: 12px;
-      padding: 0.85rem;
-      background: #fff;
-    }
-
-    .mit-engineering-page .mit-video-card video {
-      width: 100%;
-      height: auto;
-      max-height: 460px;
-      border-radius: 8px;
-      border: 1px solid #e8e8e8;
-      background: #000;
-      display: block;
-      margin-bottom: 0.55rem;
     }
 
     @media (max-width: 700px) {
@@ -181,7 +189,7 @@ featured: true
       <p>
         Related work included engineering and experimental support for optical and transdermal stimulation efforts, as well as support for animal-model prosthetics research involving gait studies, instrumentation, and controlled testing environments. Across these projects, I developed experience operating at the boundary between device design and experimental research support.
       </p>
-      <div class="mit-media-grid">
+      <div class="mit-media-grid mit-microchannel-grid">
         {% include censored_image.html
           src="/assets/img/projects/mit-engineer-biomechatronics-microchannel-growth-2.jpg"
           alt="Microchannel implant example showing directed nerve growth"
@@ -189,10 +197,13 @@ featured: true
           caption="Microchannel implant example from regeneration-oriented research (graphic content)."
           class="mit-media-card"
         %}
-        <figure class="mit-media-card">
-          <img src="/assets/img/projects/mit-engineer-biomechatronics-microchannel-strip.jpg" alt="Microchannel strip with embedded compliant channels" loading="lazy" />
-          <figcaption><em>Microchannel strip architecture with embedded channels for electrode interfacing.</em></figcaption>
-        </figure>
+        {% include censored_image.html
+          src="/assets/img/projects/mit-engineer-biomechatronics-microchannel-strip.jpg"
+          alt="Microchannel strip with embedded compliant channels"
+          warning="Sensitive research image"
+          caption="Microchannel strip architecture with embedded channels for electrode interfacing (graphic content)."
+          class="mit-media-card"
+        %}
       </div>
 
       <h4>Wilson Lab Research</h4>
@@ -280,39 +291,6 @@ featured: true
           <figcaption><em>Measurement-system design and analysis for heat-transfer instrumentation.</em></figcaption>
         </figure>
       </div>
-    </div>
-  </section>
-
-  <section class="mit-section">
-    <h2>Selected Videos</h2>
-    <p>
-      The videos below document representative prototypes and experimental systems in action. They are included as supporting material rather than as the primary content of this page.
-    </p>
-
-    <div class="mit-video-grid">
-      <figure class="mit-video-card">
-        <video controls preload="metadata">
-          <source src="/assets/video/projects/mit-engineer-letterbug-innerworkings-video.MOV" type="video/quicktime">
-          Your browser does not support embedded video playback for this format.
-        </video>
-        <figcaption><em>Letterbug internal mechanism walkthrough.</em></figcaption>
-      </figure>
-
-      <figure class="mit-video-card">
-        <video controls preload="metadata">
-          <source src="/assets/video/projects/mit-engineer-letterbug-prepaint-testing-video.MOV" type="video/quicktime">
-          Your browser does not support embedded video playback for this format.
-        </video>
-        <figcaption><em>Letterbug pre-paint testing clip.</em></figcaption>
-      </figure>
-
-      <figure class="mit-video-card">
-        <video controls preload="metadata">
-          <source src="/assets/video/projects/mit-engineer-transdermal-video.MOV" type="video/quicktime">
-          Your browser does not support embedded video playback for this format.
-        </video>
-        <figcaption><em>Representative transdermal stimulation research clip.</em></figcaption>
-      </figure>
     </div>
   </section>
 
