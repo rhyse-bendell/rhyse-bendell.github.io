@@ -39,3 +39,18 @@ The first simulation study examined situational awareness and communication desi
 The second simulation study focused on trust, mental models, and appropriate reliance. Again using FIRE, we created a virtual cordon-and-search mission where the human participant monitored the perimeter while an autonomous robot teammate searched buildings and sent image reports through the MMI. Key manipulations varied how much reliability information participants received about the robot and whether robot error consequences were framed as low risk or high risk. Results showed that when participants received richer, situation-specific reliability information, they formed better mental models and relied on the robot more appropriately. Risk framing shifted perceived risk, but did not significantly alter reliance behavior in the same way. The broader implication was that calibrated trust in human-robot teams depends not only on robot capability, but also on how transparently that capability is communicated.
 
 Across both simulation studies, the overarching goal remained consistent: understanding how interface design and information structure shape operationally relevant human-robot teaming. Together, this work produced empirical findings and practical guidance for building robot teammates that communicate more effectively, support stronger situational awareness, and foster calibrated trust rather than blind reliance.
+
+## Related Publications
+
+- Howard et al. (2022). [An Intelligence Architecture for Grounded Language Communication with Field Robots](https://doi.org/10.55417/fr.2022017).
+- Sasser et al. (2020). [Exploring the Effect of Virtual Robot Acceleration on Perceived Competitiveness/Cooperativeness, Animacy, and Intelligence](https://doi.org/10.1177/1071181320641382).
+- Barber & Bendell (2019). [Design Approach for Investigating Multimodal Communication in Dismounted Soldier-Robot Interaction](https://doi.org/10.1007/978-3-030-30033-3_1).
+- Bendell, Vasquez, & Jentsch (2019). Human Performance with Autonomous Robotic Teammates: Research Methodologies and Simulations. *Book chapter in Human Performance in Automated and Autonomous Systems.*
+- Bendell, Vasquez, & Jentsch (2019). [The Influence of Signal Presentation Factors on Performance of an Immersive, Continuous Signal Detection Task](https://doi.org/10.1007/978-3-030-20148-7_4).
+- Bendell & Jentsch (2019). [Sex-related Differences in Spatial Ability and Signal Detection Task Performance](https://doi.org/10.1177/1071181319631059).
+- Williams et al. (2019). [Exploring the Effect of Stimuli Characteristics on Signal Detection Performance: Sex Influenced Targeting Bias](https://doi.org/10.1177/1071181319631476).
+- Bendell, Vasquez, & Jentsch (2019). [Multiple Resource Loading and Auditory Preemption during a Continuous Signal Detection Task](https://doi.org/10.1177/1071181319631478).
+- Vasquez, Bendell, Talone, & Jentsch (2019). [Exploring the Utility of Subjective Workload Measures for Capturing Dual-Task Resource Loading](https://doi.org/10.1177/1071181319631470).
+- Bendell, Vasquez, Talone, & Jentsch (2018). [Evaluation and Benefits of Head-Mounted Display Systems for HRI Research](https://doi.org/10.1177/1541931218621336).
+- Vasquez et al. (2018). [Development of a Signal Detection-Based Task for Research on Distributed Human-Robot Teaming within Immersive Virtual Reality](https://stars.library.ucf.edu/scopus2015/8927/).
+- Vasquez et al. (2018). [The Use of Immersive Virtual Reality for the Test and Evaluation of Interactions with Simulated Agents](https://doi.org/10.1007/978-3-319-94223-0_2).

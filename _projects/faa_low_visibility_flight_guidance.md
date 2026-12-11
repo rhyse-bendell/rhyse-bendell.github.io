@@ -47,7 +47,7 @@ My role focused on statistical analysis and visualization of flight-performance 
 
 These analyses informed an evidence-based evaluation of the operational implications of flight-deck guidance technologies. The findings were not limited to the presence or absence of a HUD: performance depended on the phase of flight, the measure being assessed, and the experimental configuration.
 
-## Publication and Research Resources
+## Related Publications
 
 The research contributed to the peer-reviewed conference paper:
 

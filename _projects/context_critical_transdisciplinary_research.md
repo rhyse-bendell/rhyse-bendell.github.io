@@ -35,3 +35,11 @@ Another major line of ongoing work centers on the measurement of “digital exha
 In practical terms, that means we are building toward an observational framework that links workshop behavior, team products, and digital collaboration traces into a more unified account of scientific teamwork. Shared documents, writing histories, revision patterns, communication exchanges, and artifact development can all provide evidence about who is contributing, how ideas are being integrated, where coordination bottlenecks arise, and whether collaboration is broadly distributed or concentrated in a few key individuals. This line of work is still developing, but it is a central part of the project’s long-term value because it opens the possibility of studying science teams in ways that are both theoretically grounded and embedded in their ordinary work practices.
 
 Finally, the project remains active as a platform for understanding how context shapes the future of team science itself. The workshop model, the contextual measures, and the digital exhaust framework are all part of a broader effort to understand how scientific teams generate ideas, coordinate expertise, and prepare new research agendas in increasingly complex problem spaces. The immediate outputs may include collaborative papers and grant concepts, but the larger contribution is methodological and theoretical: building better ways to observe, explain, and eventually support the work of transdisciplinary science teams.
+
+## Related Publications
+
+- Fiore, Bendell, Chamberlain, et al. (2026). [Digital Exhaust as Team Data: A Socio-Technical Measurement Framework for Monitoring and Supporting Digitally Mediated Scientific Teams](https://doi.org/10.1177/10711813261475194).
+
+### Conference presentations
+
+- Fiore & Bendell (2026). [What Scientists Say Makes Interdisciplinary Teams Work (and What Gets in the Way)](https://hfesam2026.conference-program.com/presentation/?id=POST506&sess=sess246). *HFES conference poster.*

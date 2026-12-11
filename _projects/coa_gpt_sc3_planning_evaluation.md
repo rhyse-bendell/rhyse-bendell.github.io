@@ -37,9 +37,9 @@ The overall outcome was encouraging. SMEs viewed the technology as promising and
 
 At the same time, the study clarified where further development would matter most. SMEs emphasized the importance of better temporal phasing, improved traceability from generated recommendations back to source materials, tighter synchronization between COA-GPT and the simulator, and stronger support for collaborative and distributed planning roles. Even with those limitations, the technologies were regarded as effective enough to justify continued development and rigorous future experimentation. From a portfolio perspective, this project demonstrates work not only on AI-enabled military planning tools, but on the careful empirical evaluation needed to make those tools credible, usable, and relevant to real-world command workflows.
 
-## Publicly Released Technical Reports
+## Related Publications
 
-Two reports arising from this research are available through the DEVCOM Army Research Laboratory technical-report archive. Both are approved for public release with unlimited distribution.
+The following technical reports arising from this research are available through the DEVCOM Army Research Laboratory technical-report archive. Both are approved for public release with unlimited distribution.
 
 - Gremillion, G. M., Canady, J. D., Wright, J. L., Scharine, A. A., Krausman, A. S., Smith, R., Wachsman, A., Stauff, A., Gerichs, W., Bendell, R., Williams, J., et al. (2026). *An Integrated Technology System to Streamline the Military Decision-Making Process for Scalable Cross-Echelon Command and Control (SC3) of the Future (Higher Echelon FY25 Soldier Touchpoint Report).* DEVCOM Army Research Laboratory, ARL-TR-10475 (October 27, 2026). [Official report and PDF](https://arl.devcom.army.mil/arlreport/arl-tr-10475/).
 - Bendell, R., & Williams, J. (2026). *Supporting Distributed, Disrupted Command and Control: Annotated Bibliography.* DEVCOM Army Research Laboratory, ARL-CR-0886 (January 7, 2026). [Official report and PDF](https://arl.devcom.army.mil/arlreport/arl-cr-0886/).
