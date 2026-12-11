@@ -16,66 +16,112 @@ featured: true
 <div class="mit-engineering-page">
   <style>
     .mit-engineering-page {
+      width: 100%;
       max-width: 980px;
       margin: 0 auto;
     }
 
+    .mit-engineering-page p {
+      line-height: 1.72;
+    }
+
     .mit-engineering-page .mit-section {
-      margin: 2.25rem 0;
+      margin: 2.3rem 0 0;
+    }
+
+    .mit-engineering-page .mit-section + .mit-section {
+      padding-top: 2.1rem;
+      border-top: 1px solid #e6eaf0;
+      margin-top: 2.8rem;
+    }
+
+    .mit-engineering-page .mit-section > h2 {
+      margin: 0 0 1rem;
+      padding: 0;
+      line-height: 1.25;
     }
 
     .mit-engineering-page .mit-subsection {
-      margin: 1.6rem 0;
+      margin: 1.75rem 0 2.2rem;
+    }
+
+    .mit-engineering-page .mit-subsection h3 {
+      margin: 0 0 1.1rem;
+    }
+
+    .mit-engineering-page .mit-subsection h4 {
+      margin: 2.1rem 0 0.75rem;
     }
 
     .mit-engineering-page .mit-lead {
       font-size: 1.05rem;
-      line-height: 1.7;
+      line-height: 1.72;
     }
 
+    /* Two-image galleries share a clear row, without equal-height image boxes. */
     .mit-engineering-page .mit-media-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1rem;
-      margin-top: 0.9rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
+      gap: 1.15rem;
+      margin: 1.15rem 0 1.7rem;
     }
 
     .mit-engineering-page .mit-media-card {
-      border: 1px solid #e6e6e6;
+      min-width: 0;
+      margin: 0;
+      border: 1px solid #e1e6ed;
       border-radius: 12px;
-      background: #fff;
       overflow: hidden;
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(28, 45, 62, 0.045);
     }
 
-    .mit-engineering-page .mit-media-card img {
+    /* Let photographs and diagrams determine the card's actual height. */
+    .mit-engineering-page .mit-media-card > img,
+    .mit-engineering-page .mit-media-card > a > img {
+      display: block;
       width: 100%;
       height: auto;
-      display: block;
-      max-height: 320px;
+      max-height: none;
       object-fit: contain;
-      background: #fafafa;
+    }
+
+    .mit-engineering-page .mit-media-card > a {
+      display: block;
     }
 
     .mit-engineering-page .mit-media-card figcaption {
+      padding: 0.75rem 0.9rem 0.85rem;
       margin: 0;
-      padding: 0.7rem 0.85rem 0.85rem;
+      line-height: 1.45;
       font-size: 0.92rem;
-      line-height: 1.4;
-      color: #333;
+      color: #3c4755;
     }
 
-    /* Keep both neural-interface photos and their warnings on a common grid. */
+    /* A lone image gets a deliberately sized card instead of an empty page-width box. */
+    .mit-engineering-page .mit-media-grid > .mit-media-card:only-child {
+      grid-column: 1 / -1;
+      width: 100%;
+      max-width: 610px;
+      justify-self: center;
+    }
+
+    /* Poster images are tall/detail-heavy; keep them in a compact, readable frame. */
+    .mit-engineering-page .mit-media-grid--poster > .mit-media-card:only-child {
+      max-width: 475px;
+    }
+
+    /* Graphic research imagery retains matching, clearly labeled reveal controls. */
     .mit-engineering-page .mit-microchannel-grid .mit-media-card {
       display: flex;
       flex-direction: column;
-      min-width: 0;
     }
 
     .mit-engineering-page .mit-microchannel-grid .censored-image__media {
       width: 100%;
       aspect-ratio: 3 / 2;
-      flex-shrink: 0;
+      flex: none;
       background: #101820;
     }
 
@@ -93,32 +139,33 @@ featured: true
     }
 
     .mit-engineering-page .mit-microchannel-grid .censored-image__toggle {
-      color: #ffffff;
+      color: #fff;
       background: rgba(5, 8, 14, 0.64);
     }
 
-    .mit-engineering-page .mit-callout {
-      border: 1px solid #e3e3e3;
-      border-left: 4px solid #8d8d8d;
-      border-radius: 10px;
-      background: #fafafa;
-      padding: 0.8rem 0.95rem;
-      margin-top: 0.9rem;
-      font-size: 0.94rem;
+    /* Put the citations in the same content column and vertical rhythm. */
+    .mit-engineering-page .mit-related-publications ul {
+      padding-left: 1.45rem;
+      margin: 0.6rem 0 0;
     }
 
-    .mit-engineering-page .mit-callout.warning {
-      border-left-color: #9a5d00;
-      background: #fff8ee;
+    .mit-engineering-page .mit-related-publications li {
+      padding-left: 0.05rem;
+      margin-bottom: 0.55rem;
+      line-height: 1.6;
     }
 
     @media (max-width: 700px) {
-      .mit-engineering-page {
+      .mit-engineering-page .mit-media-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .mit-engineering-page .mit-media-grid > .mit-media-card:only-child {
         max-width: 100%;
       }
 
-      .mit-engineering-page .mit-media-grid {
-        grid-template-columns: 1fr;
+      .mit-engineering-page .mit-section + .mit-section {
+        padding-top: 1.7rem;
       }
     }
   </style>
@@ -126,7 +173,6 @@ featured: true
   <section class="mit-section">
     <h2>Overview</h2>
 
-    {% include project_overview_figure.html %}
     <p class="mit-lead">
       This page brings together selected engineering and research work from my undergraduate years at MIT, including work with the <a href="https://www.media.mit.edu/groups/biomechatronics/overview/" target="_blank" rel="noopener noreferrer">Biomechatronics Group at the MIT Media Lab</a>. Across biomechanics, neuroengineering, instrumentation, and product design, these projects developed the technical foundation that still shapes how I approach research and system building: start from first principles, build real things, measure performance carefully, and iterate until the design is both analytically defensible and practically workable.
     </p>
@@ -269,9 +315,11 @@ featured: true
       <p>
         I contributed to the modeling and prototype development process used to compare simulated and embodied performance. The project involved dynamics modeling, electromechanical implementation, and motion characterization using experimental observation. It was a strong example of how theoretical mechanics and real hardware validation can inform one another when treated as part of the same engineering problem.
       </p>
-      <div class="mit-media-grid">
+      <div class="mit-media-grid mit-media-grid--poster">
         <figure class="mit-media-card">
-          <img src="/assets/img/projects/mit-engineer-maxwellcat-poster.png" alt="Maxwell's Cat technical poster" loading="lazy" />
+          <a href="/assets/img/projects/mit-engineer-maxwellcat-poster.png" target="_blank" rel="noopener noreferrer" aria-label="View full-size research poster">
+            <img src="/assets/img/projects/mit-engineer-maxwellcat-poster.png" alt="Maxwell's Cat technical poster" loading="lazy" />
+          </a>
           <figcaption><em>Poster summary of modeling and embodied validation for self-righting behavior.</em></figcaption>
         </figure>
       </div>
@@ -285,9 +333,11 @@ featured: true
       <p>
         This project was important because it strengthened the bridge between theoretical understanding and empirical measurement. Rather than treating instrumentation as a secondary step, it emphasized that the quality of a conclusion depends on the quality of the measurement strategy that supports it.
       </p>
-      <div class="mit-media-grid">
+      <div class="mit-media-grid mit-media-grid--poster">
         <figure class="mit-media-card">
-          <img src="/assets/img/projects/mit-engineer-2671-poster.PNG" alt="Measurement and instrumentation project poster" loading="lazy" />
+          <a href="/assets/img/projects/mit-engineer-2671-poster.PNG" target="_blank" rel="noopener noreferrer" aria-label="View full-size research poster">
+            <img src="/assets/img/projects/mit-engineer-2671-poster.PNG" alt="Measurement and instrumentation project poster" loading="lazy" />
+          </a>
           <figcaption><em>Measurement-system design and analysis for heat-transfer instrumentation.</em></figcaption>
         </figure>
       </div>
@@ -303,9 +353,12 @@ featured: true
       For collaborators, employers, and research partners, the value of this page is not only historical. It demonstrates that my later work in cognition, experimentation, and intelligent systems is grounded in real engineering practice: building hardware, integrating systems, supporting empirical studies, and turning technical ideas into working artifacts.
     </p>
   </section>
+
+  <section class="mit-section mit-related-publications" aria-labelledby="mit-related-publications-heading">
+    <h2 id="mit-related-publications-heading">Related Publications</h2>
+    <ul>
+      <li>Maimon et al. (2017). <a href="https://doi.org/10.1088/1741-2552/aa5e20">Transdermal optogenetic peripheral nerve stimulation</a>.</li>
+      <li>Maimon et al. (2016). <a href="https://doi.org/10.4172/2329-9096.1000332">Assessment of nerve regeneration through a novel microchannel array</a>.</li>
+    </ul>
+  </section>
 </div>
-
-## Related Publications
-
-- Maimon et al. (2017). [Transdermal optogenetic peripheral nerve stimulation](https://doi.org/10.1088/1741-2552/aa5e20).
-- Maimon et al. (2016). [Assessment of nerve regeneration through a novel microchannel array](https://doi.org/10.4172/2329-9096.1000332).
